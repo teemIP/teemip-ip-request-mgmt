@@ -577,6 +577,6 @@ Dict::Add('ZH CN', 'Chinese', '简体中文', array(
 	'UI:IPManagement:Action:Portal:IPRequestSubnetCreateV4' => 'IPv4 子网创建',
 	'UI:IPManagement:Action:Portal:IPRequestSubnetCreateV6' => 'IPv6 子网创建',
 	'UI:IPManagement:Action:Portal:IPRequestSubnetUpdate' => '子网更新',
-	'UI:IPManagement:Action:Portal:IPRequestSubnetDelete' => '子网删除',
+	'UI:IPManagement:Action:Portal:IPRequestSubnetDelete' => '子网释放',
 ));
 

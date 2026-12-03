@@ -553,6 +553,6 @@ Dict::Add('DE DE', 'German', 'Deutsch', array(
 	'UI:IPManagement:Action:Portal:IPRequestSubnetCreateV4' => 'IPv4 Subnetz erzeugen',
 	'UI:IPManagement:Action:Portal:IPRequestSubnetCreateV6' => 'IPv6 Subnetz erzeugen',
 	'UI:IPManagement:Action:Portal:IPRequestSubnetUpdate' => 'Subnetz Update',
-	'UI:IPManagement:Action:Portal:IPRequestSubnetDelete' => 'Subnetz Löschen',
+	'UI:IPManagement:Action:Portal:IPRequestSubnetDelete' => 'Subnetz Freigabe',
 
 ));
