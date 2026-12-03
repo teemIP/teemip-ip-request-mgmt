@@ -553,6 +553,6 @@ Dict::Add('IT IT', 'Italian', 'Italiano', array(
 	'UI:IPManagement:Action:Portal:IPRequestSubnetCreateV4' => 'Creazione della sottorete IPv4',
 	'UI:IPManagement:Action:Portal:IPRequestSubnetCreateV6' => 'Creazionde di una sottorete IPv6',
 	'UI:IPManagement:Action:Portal:IPRequestSubnetUpdate' => 'Aggiornamento della sottorete',
-	'UI:IPManagement:Action:Portal:IPRequestSubnetDelete' => 'Candellazione della sottorete',
+	'UI:IPManagement:Action:Portal:IPRequestSubnetDelete' => 'Rilascio della sottorete',
 	
 ));

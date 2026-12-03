@@ -553,6 +553,6 @@ Dict::Add('PT BR', 'Brazilian', 'Brazilian', array(
 	'UI:IPManagement:Action:Portal:IPRequestSubnetCreateV4' => 'Criação de Sub-rede IPv4',
 	'UI:IPManagement:Action:Portal:IPRequestSubnetCreateV6' => 'Criação de Sub-rede IPv6',
 	'UI:IPManagement:Action:Portal:IPRequestSubnetUpdate' => 'Atualização de Sub-rede',
-	'UI:IPManagement:Action:Portal:IPRequestSubnetDelete' => 'Exclusão de Sub-rede',
+	'UI:IPManagement:Action:Portal:IPRequestSubnetDelete' => 'Liberação de Sub-rede',
 
 ));
